@@ -43,7 +43,7 @@
 }
 
 .forecast-box{
-    height: 70vh;
+    height: 65vh;
     padding: 1rem;
     background-color: transparent;
     display: grid;
@@ -76,6 +76,20 @@
 .forecast-box div{
     border-radius: 5px;
 }
+
+.settings-name{
+    color: var(--neutral-0);
+}
+
+.setting{
+    background-color:var(--neutral-600);
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    gap:5px;
+    padding: 5px;
+}
+
 
 
 

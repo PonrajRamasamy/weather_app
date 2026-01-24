@@ -6,6 +6,54 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <title>Frontend Mentor | Weather app</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+
+    .search{
+      display:flex;
+      gap:8px;
+      margin-top: 1rem;
+    }
+
+    .search-box input {
+      height: 1.9rem;
+      border-radius: 5px;
+      padding-left: 3rem;
+      width: 20rem;
+      background-color:var(--neutral-600) ;
+      border:none;
+    }
+
+    .search-button{
+      border-radius: 5px;
+      background-color: var(--blue-500);
+      outline: none;
+      border: none;
+      color: aliceblue;
+      width: 5rem;
+    }
+
+    .search-button :hover,
+    .search-button:focus{
+        outline: none;
+    }
+
+    .search-box input::placeholder{
+        color:aliceblue
+    }
+
+    .search-box input:hover,
+    .search-box input:focus{
+        border:none;
+        outline: none;
+    }
+
+    .search-icon{
+      position: absolute;
+      padding: 8.5px;
+      margin-left: 15px;
+      width: 17px;
+    }  
+  </style>
 </head>
 <body>
   <div class="main-container">
@@ -16,11 +64,12 @@
 
       <div class="setting">
           <img class="setting-icon" src="assets/images/icon-units.svg">
-          <span>Units</span>
+          <span class="settings-name">Units</span>
+          <img class="setting-dropdown" src="assets/images/icon-dropdown.svg">
       </div>
     </div>
 
-    <div class="title">How is the sky looking Today</div>
+    <div class="title">How is the sky looking today?</div>
 
     <div class="search">
       <div class="search-box">
